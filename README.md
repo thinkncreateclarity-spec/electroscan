@@ -1,1 +1,2 @@
-# ElectroScan CLI
+# Electroscan
+Coimbatore electronics price tracker (CLI)
