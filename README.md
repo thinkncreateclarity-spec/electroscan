@@ -1,2 +1,3 @@
+**Status:** Prototype. This repository is experimental and may not yet have CI, tests, or stable APIs.
 # Electroscan
-Coimbatore electronics price tracker (CLI)
+electronics price tracker (CLI)
